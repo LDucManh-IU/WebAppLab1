@@ -1,0 +1,21 @@
+.frame{
+            border: 3px solid darkblue;
+            padding: 10px;
+            position:relative;
+            width: 700px;   
+        }
+.quote{
+    border: 2px solid black;
+    padding: 1cap;
+    font-style: oblique;
+    color: gray;
+    background-color: lightblue;
+}
+.link{
+    color: blue;
+    text-decoration: none;
+}
+.link:hover{
+    color: red;
+    text-decoration: none;
+}
